@@ -1,0 +1,4 @@
+# Правила gear для simulide (AltLinux): дерево ветки afalina (upstream
+# github.com/Arcachofo/SimuliDE_110, стабильная ветка 1.1.0) без наших файлов.
+spec: .gear/simulide.spec
+tar: . name=@name@-@version@ exclude=.gear/** exclude=README-AFALINA.md exclude=update-sources.sh
